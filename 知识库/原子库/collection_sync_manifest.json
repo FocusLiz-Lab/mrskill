@@ -38,8 +38,8 @@
     },
     "https://www.youtube.com/watch?v=DJat2GMfVeU": {
       "source_path": "youtube_transcript/03 关系健康与生活智慧/261107 别再随叫随到，你的人生会彻底改变 - Eric Thomas.md",
-      "sha256": "426b709051c23503a1827e884e5003725ee259a8475f042227bc4ddaecf78b65",
-      "atoms": 25
+      "sha256": "64a489f44176e9d3d99bb360e7a9483c8bda990b43e03065e0ce2a38cc4ec419",
+      "atoms": 26
     },
     "https://www.youtube.com/watch?v=x6fJdde1NOM": {
       "source_path": "youtube_transcript/03 关系健康与生活智慧/261109 你的人生在做什么？一位89岁老人给你的最佳建议.md",
@@ -50,6 +50,26 @@
       "source_path": "youtube_transcript/03 关系健康与生活智慧/261112 你一生中最该听的女性健康建议.md",
       "sha256": "5c9ff9e638aeee0f708d9f8164bbb60b62dca3f91dedc798c2711f95cd777b03",
       "atoms": 22
+    },
+    "https://www.youtube.com/watch?v=Xc_mWstSM6U": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261121 如果你和别人相处时感到焦虑，一定要看这支视频 - 沟通专家 Vinh Giang.md",
+      "sha256": "c019a1e59018d0f41007aca6dafeef8030c27e0c7de25ab9532a340be2564dc0",
+      "atoms": 20
+    },
+    "https://www.youtube.com/watch?v=Anlh9h-W7H0": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261123 我花了58年才想明白的事，48分钟讲给你听.md",
+      "sha256": "f5eb2d9bddf80ae86a59d09b7387f0a5a624911d3e7dd54f3c089b186f9fea47",
+      "atoms": 14
+    },
+    "https://www.youtube.com/watch?v=5TJvGMAtb6U": {
+      "source_path": "youtube_transcript/03 关系健康与生活智慧/261116 男人都该听的话，女人都该懂的道理.md",
+      "sha256": "6d401e6c84e5db838f6deca70ccad12fe94fcff6ccc96707ea598b5c4d62ce9f",
+      "atoms": 9
+    },
+    "https://www.youtube.com/watch?v=PBUMOJ3M0DQ": {
+      "source_path": "youtube_transcript/03 关系健康与生活智慧/261119 如何比 99% 的人更会说话：顶级沟通专家的完整方法论.md",
+      "sha256": "2fb0d92b4e467d4bb35d59980cd9536252cb0acf70c8273f0f3f72466151bee3",
+      "atoms": 14
     }
   }
 }
