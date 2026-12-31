@@ -115,6 +115,26 @@
       "source_path": "youtube_transcript/01 行动力与自我改变/261221 2027 重启：7 个自问，让明年成为最好的一年.md",
       "sha256": "d21d817124c6eb7132468d78ec5bb8c0cb963783f0a605de2dfb8489bab70ab0",
       "atoms": 38
+    },
+    "https://www.youtube.com/watch?v=7Hgzzrsg0lE": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261219 8个改变人生的习惯——2027年我在用的最实用专家建议.md",
+      "sha256": "10ecd8e387b55b9da8dac1eade933ef3364f33a6d7844a496f72403f213865b4",
+      "atoms": 36
+    },
+    "https://www.youtube.com/watch?v=fsIh4FZHVfQ": {
+      "source_path": "youtube_transcript/261224 哈佛头号研究员：2027年如何更幸福.md",
+      "sha256": "1d2bdc21e5cb373797e0ddb0c74175922b9a000e59df4e7712f204a23c880a9c",
+      "atoms": 37
+    },
+    "https://www.youtube.com/watch?v=t528HMsjJLM": {
+      "source_path": "youtube_transcript/261228 如果今年只为自己做一件事，就做这一件——2027 重启.md",
+      "sha256": "413f250e5fd65e21340fba17282504da546528e97026096fd2676e428b861f8e",
+      "atoms": 43
+    },
+    "https://www.youtube.com/watch?v=-ZJLzXsfj9k": {
+      "source_path": "youtube_transcript/261231 吃这个，减重、睡得更好、精力更充沛｜Dan Gubler 医生.md",
+      "sha256": "f7d2108bc03447a8e949c1b6bcb4314df17dc93406f663347e3c4c23a185dd56",
+      "atoms": 57
     }
   }
 }
