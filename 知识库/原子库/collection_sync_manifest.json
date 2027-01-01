@@ -118,23 +118,33 @@
     },
     "https://www.youtube.com/watch?v=7Hgzzrsg0lE": {
       "source_path": "youtube_transcript/01 行动力与自我改变/261219 8个改变人生的习惯——2027年我在用的最实用专家建议.md",
-      "sha256": "10ecd8e387b55b9da8dac1eade933ef3364f33a6d7844a496f72403f213865b4",
-      "atoms": 36
+      "sha256": "37e6532b4b24c38d867ca6a0ecdf899a77532872f825ac73839649ebf8933341",
+      "atoms": 27
     },
     "https://www.youtube.com/watch?v=fsIh4FZHVfQ": {
       "source_path": "youtube_transcript/261224 哈佛头号研究员：2027年如何更幸福.md",
-      "sha256": "1d2bdc21e5cb373797e0ddb0c74175922b9a000e59df4e7712f204a23c880a9c",
-      "atoms": 37
+      "sha256": "d5c11129e49386ac4af9e871fd0fab829576ad2aa54ee0292ba2e2fb325ca7b6",
+      "atoms": 34
     },
     "https://www.youtube.com/watch?v=t528HMsjJLM": {
       "source_path": "youtube_transcript/261228 如果今年只为自己做一件事，就做这一件——2027 重启.md",
-      "sha256": "413f250e5fd65e21340fba17282504da546528e97026096fd2676e428b861f8e",
-      "atoms": 43
+      "sha256": "3d6cbb17fe4a546e62087154344c1c14511c64187fcca78d7c5160c932b169cd",
+      "atoms": 36
     },
     "https://www.youtube.com/watch?v=-ZJLzXsfj9k": {
       "source_path": "youtube_transcript/261231 吃这个，减重、睡得更好、精力更充沛｜Dan Gubler 医生.md",
-      "sha256": "f7d2108bc03447a8e949c1b6bcb4314df17dc93406f663347e3c4c23a185dd56",
-      "atoms": 57
+      "sha256": "c5ace090dab6aafae06b445f5d1795644a7ad9d8db55a525dce0533742193312",
+      "atoms": 73
+    },
+    "https://www.youtube.com/watch?v=4nk4pOmAuAg": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261214 听过最好的专家建议：7 个让你状态更好、形象更佳、生活更从容的启示.md",
+      "sha256": "9bd55a21ec87f2173b6f44f5628aebe14ba4ee007426124459114b261e169ae6",
+      "atoms": 31
+    },
+    "https://www.youtube.com/watch?v=yI2ku4V2DVA": {
+      "source_path": "youtube_transcript/01 行动力与自我改变/261217 如何认清自己，找到真正想要的东西.md",
+      "sha256": "0a5f128bb8c1f5fd4b49244b16bef649968662e042c6c97a1b43001468fe51a9",
+      "atoms": 23
     }
   }
 }
